@@ -22,3 +22,9 @@ Minimal reproduction for npm `lockFileMaintenance` reading leftover `node_module
 During npm `lockFileMaintenance`, `package-lock.json` should be regenerated cleanly from the registry:
 - `ms` updates from `2.1.2` to `2.1.3`.
 - All entries in `package-lock.json` retain their `resolved` and `integrity` fields.
+
+## Related PR
+
+- Upstream fix: https://github.com/renovatebot/renovate/pull/49368
+- Broken `lockFileMaintenance` PR (unmodified Renovate v48.0.4): https://github.com/jetersen-cloud/renovate-repro-npm-lfm-node-modules/pull/5
+- Fixed `lockFileMaintenance` PR (with fix): https://github.com/jetersen-cloud/renovate-repro-npm-lfm-node-modules/pull/8
