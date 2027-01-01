@@ -1,0 +1,9 @@
+{
+  "name": "renovate-repro-npm-lfm-node-modules",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-odd": "3.0.0",
+    "ms": "^2.1.0"
+  }
+}

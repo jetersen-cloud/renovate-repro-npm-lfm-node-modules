@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": ["npm"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["at any time"]
+  },
+  "postUpgradeTasks": {
+    "commands": ["npm ci", "node create-cache.mjs"],
+    "executionMode": "branch"
+  }
+}
